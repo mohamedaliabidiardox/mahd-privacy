@@ -13,44 +13,66 @@
   h1 { font-size:1.8rem; margin:0 0 4px; }
   h2 { font-size:1.2rem; margin:32px 0 8px; color:var(--accent); }
   .meta { color:var(--muted); font-size:.9rem; margin-bottom:24px; }
-  nav a { color:var(--accent); margin-right:16px; }
+  nav { display:flex; flex-wrap:wrap; gap:8px 16px; }
+  nav a { color:var(--accent); }
   hr { border:0; border-top:1px solid var(--line); margin:56px 0; }
   ul { padding-left:20px; }
-  a { color:var(--accent); }
+  [dir="rtl"] ul { padding-left:0; padding-right:20px; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
 </style>
 </head>
 <body>
 <main>
-<nav><a href="#fr">Français</a><a href="#en">English</a><a href="#ar">العربية</a><a href="#de">Deutsch</a><a href="#it">Italiano</a></nav>
+<nav><a href="#fr">Français</a><a href="#en">English</a><a href="#ar">العربية</a><a href="#de">Deutsch</a><a href="#it">Italiano</a><a href="#es">Español</a><a href="#pt">Português</a></nav>
 
+<!-- ============================== FRANÇAIS ============================== -->
 <section id="fr" lang="fr">
 <h1>Règles de confidentialité – MahD</h1>
-<p class="meta">Dernière mise à jour : 19 octobre 2026</p>
+<p class="meta">Dernière mise à jour : 2 décembre 2026</p>
 
-<p>MahD est une application de suivi des premiers jours de bébé (tétées, biberons, couches, soins, poids, photos, tire-lait). Elle est éditée par <strong>ABIDI Mohamed-Ali</strong> (« nous »). Cette page explique comment l'application traite vos données.</p>
+<p>MahD est une application de suivi de bébé et de sa maman : repas, couches, sommeil, soins, santé, croissance, souvenirs, rendez-vous et démarches. Elle est éditée par <strong>ABIDI Mohamed-Ali</strong> (« nous »). Cette page explique comment l'application traite vos données.</p>
 
 <h2>En résumé</h2>
-<p>MahD fonctionne <strong>entièrement hors ligne</strong>. Il n'y a ni compte, ni serveur, ni synchronisation. Toutes les informations que vous saisissez restent sur votre téléphone. Nous ne collectons, ne recevons et ne partageons aucune donnée.</p>
+<p>MahD fonctionne <strong>hors ligne</strong>. Il n'y a ni compte, ni serveur MahD, ni synchronisation. Tout ce que vous saisissez reste sur votre téléphone. Nous ne collectons, ne recevons et ne partageons aucune donnée vous concernant ou concernant votre bébé. La seule connexion faite par l'application sert à savoir si une nouvelle version existe (voir « Connexion à Internet »).</p>
 
 <h2>Données que vous saisissez</h2>
 <p>L'application vous permet d'enregistrer, uniquement sur votre appareil :</p>
 <ul>
-  <li>les informations de suivi de bébé (heures et durées de tétées, biberons, couches, soins, poids, notes) ;</li>
-  <li>les informations de tire-lait ;</li>
-  <li>des photos que vous choisissez d'ajouter.</li>
+  <li>le profil de bébé (prénom, nom si vous le renseignez, date de naissance, sexe) ;</li>
+  <li>le suivi au quotidien : tétées, biberons, repas et diversification, couches, sommeil, activités, soins ;</li>
+  <li>des informations de santé : traitements et médicaments, températures, symptômes, vaccins, rendez-vous et notes pour le professionnel de santé ;</li>
+  <li>la croissance : poids, taille, périmètre crânien, dents, premières fois ;</li>
+  <li>le suivi de la maman : tirage de lait et stock de lait ;</li>
+  <li>vos contacts utiles (pédiatre, nounou, crèche…) que vous ajoutez vous-même ;</li>
+  <li>les photos et documents (papiers scannés, PDF) que vous choisissez d'ajouter.</li>
 </ul>
 <p>Ces données sont stockées localement dans l'espace de l'application. Elles ne sont jamais envoyées à nous ni à un tiers.</p>
 
 <h2>Autorisations</h2>
 <ul>
-  <li><strong>Appareil photo / photos :</strong> uniquement si vous ajoutez une photo, pour la prendre ou la choisir dans votre galerie. Les photos restent sur l'appareil.</li>
+  <li><strong>Appareil photo / photos :</strong> uniquement quand vous ajoutez une photo ou un document, pour le prendre ou le choisir dans votre galerie. Sur iPhone, MahD enregistre une photo dans votre photothèque seulement si vous le demandez.</li>
+  <li><strong>Notifications :</strong> pour les rappels que vous programmez (soins, traitements, rendez-vous…) et le chrono en cours. Elles sont créées sur le téléphone, sans serveur. Vous pouvez masquer leur détail sur l'écran verrouillé dans les Réglages.</li>
+  <li><strong>Internet :</strong> uniquement pour la vérification de nouvelle version et pour ouvrir les liens que vous touchez.</li>
+</ul>
+<p>MahD n'accède ni à votre position, ni à vos contacts du téléphone, ni au micro.</p>
+
+<h2>Connexion à Internet</h2>
+<ul>
+  <li><strong>Nouvelle version :</strong> au plus une fois par jour, et seulement si le téléphone est connecté, l'application télécharge un petit fichier public (<code>version.json</code>) hébergé sur GitHub Pages, pour vous proposer une mise à jour. Aucune de vos données n'est envoyée. Comme pour toute page web, l'hébergeur GitHub reçoit des informations techniques de connexion (adresse IP, type d'appareil), selon sa propre <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité</a> ; nous n'y avons pas accès.</li>
+  <li><strong>Liens :</strong> quand vous touchez un lien (sites officiels, fiche de l'application sur le store), il s'ouvre dans votre navigateur ou votre store, qui applique ses propres règles.</li>
 </ul>
 
+<h2>Widget, notifications et écran verrouillé</h2>
+<p>Si vous les utilisez, le widget d'écran d'accueil, le chrono en cours (notification, écran verrouillé, Dynamic Island) et les rappels peuvent afficher le prénom de bébé et les heures des derniers repas, couches ou sommeil. Ces informations sont visibles par toute personne qui voit votre écran. Vous pouvez retirer le widget, masquer le détail des rappels ou désactiver ces fonctions dans les Réglages.</p>
+
+<h2>Exports et partage</h2>
+<p>Vous pouvez créer une sauvegarde (fichier ZIP), un résumé PDF ou un texte à partager. Ces fichiers sont créés sur le téléphone uniquement quand vous le demandez, puis envoyés là où vous le choisissez (e-mail, messagerie, stockage). Une fois partagés, ils relèvent du service que vous avez choisi.</p>
+
 <h2>Partage avec des tiers</h2>
-<p>Aucun. MahD n'intègre aucun outil de publicité, de mesure d'audience ni de suivi.</p>
+<p>Aucun. MahD n'intègre aucun outil de publicité, de mesure d'audience ni de suivi, et ne vend ni ne partage aucune donnée.</p>
 
 <h2>Sauvegarde de l'appareil</h2>
-<p>Si vous avez activé la sauvegarde de votre téléphone (par exemple la sauvegarde Google ou iCloud), le système peut inclure les données de l'application dans cette sauvegarde. Elle est gérée par votre système d'exploitation et votre compte, pas par MahD.</p>
+<p>Si la sauvegarde de votre téléphone est activée, le système peut y inclure les données de l'application. Sur Android, la sauvegarde Google contient les données de suivi et les réglages ; les photos et documents n'y sont pas, mais ils sont transférés lors d'un changement de téléphone. Sur iPhone, la sauvegarde iCloud peut contenir l'ensemble des données. Ces sauvegardes sont gérées par votre système et votre compte, pas par MahD.</p>
 
 <h2>Conservation et suppression</h2>
 <p>Les données sont conservées tant que l'application est installée. Vous pouvez les supprimer à tout moment depuis l'application ou en désinstallant MahD, ce qui efface toutes les données locales.</p>
@@ -62,7 +84,7 @@
 <p>Comme nous ne détenons aucune donnée vous concernant, nous n'avons rien à vous transmettre, rectifier ou effacer : vous gardez la maîtrise complète de vos données sur votre appareil. Pour toute question, vous pouvez nous écrire.</p>
 
 <h2>Modifications</h2>
-<p>Si une future version ajoute un compte ou une synchronisation, cette page sera mise à jour avant sa publication et la date ci-dessus modifiée.</p>
+<p>Si une future version ajoute un compte, une synchronisation ou une autre connexion, cette page sera mise à jour avant sa publication et la date ci-dessus modifiée.</p>
 
 <h2>Contact</h2>
 <p>ABIDI Mohamed-Ali – <a href="mailto:mohamedali.abidi.ardox@gmail.com">mohamedali.abidi.ardox@gmail.com</a></p>
@@ -70,34 +92,54 @@
 
 <hr>
 
+<!-- ============================== ENGLISH ============================== -->
 <section id="en" lang="en">
 <h1>Privacy Policy – MahD</h1>
-<p class="meta">Last updated: October 19, 2026</p>
+<p class="meta">Last updated: December 2, 2026</p>
 
-<p>MahD is an app for tracking a baby's first days (feeds, bottles, diapers, care, weight, photos, breast pump). It is published by <strong>ABIDI Mohamed-Ali</strong> ("we"). This page explains how the app handles your data.</p>
+<p>MahD is an app for tracking a baby and their mother: feeds, diapers, sleep, care, health, growth, memories, appointments and paperwork. It is published by <strong>ABIDI Mohamed-Ali</strong> ("we"). This page explains how the app handles your data.</p>
 
 <h2>Summary</h2>
-<p>MahD works <strong>fully offline</strong>. There is no account, no server and no sync. Everything you enter stays on your phone. We do not collect, receive or share any data.</p>
+<p>MahD works <strong>offline</strong>. There is no account, no MahD server and no sync. Everything you enter stays on your phone. We do not collect, receive or share any data about you or your baby. The only connection the app makes is to check whether a new version is available (see "Internet connection").</p>
 
 <h2>Data you enter</h2>
 <p>The app lets you record, on your device only:</p>
 <ul>
-  <li>baby tracking information (feeding times and durations, bottles, diapers, care, weight, notes);</li>
-  <li>breast pump information;</li>
-  <li>photos you choose to add.</li>
+  <li>the baby's profile (first name, last name if you enter it, date of birth, sex);</li>
+  <li>daily tracking: breastfeeding, bottles, meals and solid foods, diapers, sleep, activities, care;</li>
+  <li>health information: treatments and medications, temperatures, symptoms, vaccines, appointments and notes for the healthcare professional;</li>
+  <li>growth: weight, height, head circumference, teeth, firsts;</li>
+  <li>the mother's tracking: pumping and milk stock;</li>
+  <li>useful contacts (pediatrician, nanny, daycare…) that you add yourself;</li>
+  <li>photos and documents (scanned papers, PDFs) you choose to add.</li>
 </ul>
 <p>This data is stored locally within the app. It is never sent to us or to any third party.</p>
 
 <h2>Permissions</h2>
 <ul>
-  <li><strong>Camera / photos:</strong> only when you add a photo, to take it or pick it from your gallery. Photos stay on the device.</li>
+  <li><strong>Camera / photos:</strong> only when you add a photo or a document, to take it or pick it from your gallery. On iPhone, MahD saves a photo to your library only if you ask it to.</li>
+  <li><strong>Notifications:</strong> for the reminders you set (care, treatments, appointments…) and the running timer. They are created on the phone, without any server. You can hide their details on the lock screen in Settings.</li>
+  <li><strong>Internet:</strong> only to check for a new version and to open links you tap.</li>
+</ul>
+<p>MahD does not access your location, your phone contacts or the microphone.</p>
+
+<h2>Internet connection</h2>
+<ul>
+  <li><strong>New version:</strong> at most once a day, and only when the phone is online, the app downloads a small public file (<code>version.json</code>) hosted on GitHub Pages so it can offer you an update. None of your data is sent. As with any web page, the host GitHub receives technical connection information (IP address, device type) under its own <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>; we have no access to it.</li>
+  <li><strong>Links:</strong> when you tap a link (official websites, the app's store page), it opens in your browser or app store, which applies its own rules.</li>
 </ul>
 
+<h2>Widget, notifications and lock screen</h2>
+<p>If you use them, the home screen widget, the running timer (notification, lock screen, Dynamic Island) and reminders may show the baby's first name and the times of the latest feeds, diapers or sleep. Anyone who can see your screen can see this information. You can remove the widget, hide reminder details or turn these features off in Settings.</p>
+
+<h2>Exports and sharing</h2>
+<p>You can create a backup (ZIP file), a PDF summary or a text to share. These files are created on the phone only when you ask, then sent wherever you choose (email, messaging, storage). Once shared, they are subject to the service you chose.</p>
+
 <h2>Third parties</h2>
-<p>None. MahD contains no advertising, analytics or tracking tools.</p>
+<p>None. MahD contains no advertising, analytics or tracking tools, and does not sell or share any data.</p>
 
 <h2>Device backup</h2>
-<p>If you have enabled device backup (e.g. Google or iCloud backup), your operating system may include the app's data in that backup. This is managed by your system and account, not by MahD.</p>
+<p>If device backup is enabled, your operating system may include the app's data. On Android, Google backup contains tracking data and settings; photos and documents are not included, but they are transferred when you move to a new phone. On iPhone, iCloud backup may contain all the data. These backups are managed by your system and account, not by MahD.</p>
 
 <h2>Retention and deletion</h2>
 <p>Data is kept while the app is installed. You can delete it at any time from within the app or by uninstalling MahD, which erases all local data.</p>
@@ -109,7 +151,7 @@
 <p>Since we hold no data about you, there is nothing for us to provide, correct or erase: you keep full control of your data on your device. For any question, feel free to contact us.</p>
 
 <h2>Changes</h2>
-<p>If a future version adds an account or sync, this page will be updated before release and the date above changed.</p>
+<p>If a future version adds an account, sync or any other connection, this page will be updated before release and the date above changed.</p>
 
 <h2>Contact</h2>
 <p>ABIDI Mohamed-Ali – <a href="mailto:mohamedali.abidi.ardox@gmail.com">mohamedali.abidi.ardox@gmail.com</a></p>
@@ -117,46 +159,66 @@
 
 <hr>
 
+<!-- ============================== العربية ============================== -->
 <section id="ar" lang="ar" dir="rtl">
-<h1>سياسة الخصوصية – MahD</h1>
-<p class="meta">آخر تحديث: 19 أكتوبر 2026</p>
+<h1>سياسة الخصوصية – مهد (MahD)</h1>
+<p class="meta">آخر تحديث: 2 ديسمبر 2026</p>
 
-<p>MahD تطبيق لمتابعة الأيام الأولى للرضيع (الرضاعة، زجاجات الحليب، الحفاضات، العناية، الوزن، الصور، مضخة الحليب). ينشره <strong>ABIDI Mohamed-Ali</strong> («نحن»). توضّح هذه الصفحة كيفية تعامل التطبيق مع بياناتك.</p>
+<p>مهد تطبيق لمتابعة الرضيع وأمّه: الرضعات والوجبات، الحفاضات، النوم، العناية، الصحة، النمو، الذكريات، المواعيد والإجراءات الإدارية. ينشره <strong>ABIDI Mohamed-Ali</strong> («نحن»). توضّح هذه الصفحة كيفية تعامل التطبيق مع بياناتك.</p>
 
 <h2>باختصار</h2>
-<p>يعمل MahD <strong>دون اتصال بالإنترنت بالكامل</strong>. لا يوجد حساب ولا خادم ولا مزامنة. تبقى كل المعلومات التي تُدخلها على هاتفك. نحن لا نجمع أي بيانات ولا نستلمها ولا نشاركها.</p>
+<p>يعمل مهد <strong>دون اتصال بالإنترنت</strong>. لا يوجد حساب ولا خادم خاص بمهد ولا مزامنة. يبقى كل ما تُدخله على هاتفك. نحن لا نجمع أي بيانات عنك أو عن طفلك ولا نستلمها ولا نشاركها. الاتصال الوحيد الذي يجريه التطبيق هو للتحقق من وجود إصدار جديد (انظر «الاتصال بالإنترنت»).</p>
 
 <h2>البيانات التي تُدخلها</h2>
 <p>يتيح لك التطبيق أن تسجّل، على جهازك فقط:</p>
 <ul>
-  <li>معلومات متابعة الرضيع (أوقات الرضاعة ومدّتها، زجاجات الحليب، الحفاضات، العناية، الوزن، الملاحظات)؛</li>
-  <li>معلومات مضخة الحليب؛</li>
-  <li>الصور التي تختار إضافتها.</li>
+  <li>ملف الطفل (الاسم الأول، اسم العائلة إن أدخلته، تاريخ الميلاد، الجنس)؛</li>
+  <li>المتابعة اليومية: الرضاعة الطبيعية، زجاجات الحليب، الوجبات والتنويع الغذائي، الحفاضات، النوم، الأنشطة، العناية؛</li>
+  <li>معلومات صحية: العلاجات والأدوية، درجات الحرارة، الأعراض، اللقاحات، المواعيد والملاحظات لأخصائي الصحة؛</li>
+  <li>النمو: الوزن، الطول، محيط الرأس، الأسنان، المرّات الأولى؛</li>
+  <li>متابعة الأم: شفط الحليب ومخزون الحليب؛</li>
+  <li>جهات الاتصال المفيدة (طبيب الأطفال، المربية، الحضانة…) التي تضيفها بنفسك؛</li>
+  <li>الصور والمستندات (أوراق ممسوحة، ملفات PDF) التي تختار إضافتها.</li>
 </ul>
 <p>تُخزَّن هذه البيانات محليًا داخل التطبيق، ولا تُرسَل إلينا ولا إلى أي طرف ثالث أبدًا.</p>
 
 <h2>الأذونات</h2>
 <ul>
-  <li><strong>الكاميرا / الصور:</strong> فقط عند إضافة صورة، لالتقاطها أو اختيارها من معرض الصور. تبقى الصور على الجهاز.</li>
+  <li><strong>الكاميرا / الصور:</strong> فقط عند إضافة صورة أو مستند، لالتقاطه أو اختياره من معرض الصور. على iPhone، لا يحفظ مهد صورة في مكتبة الصور إلا إذا طلبت ذلك.</li>
+  <li><strong>الإشعارات:</strong> للتذكيرات التي تضبطها (العناية، العلاجات، المواعيد…) وللمؤقت الجاري. تُنشأ على الهاتف دون أي خادم. يمكنك إخفاء تفاصيلها على شاشة القفل من الإعدادات.</li>
+  <li><strong>الإنترنت:</strong> فقط للتحقق من وجود إصدار جديد ولفتح الروابط التي تلمسها.</li>
+</ul>
+<p>لا يصل مهد إلى موقعك ولا إلى جهات اتصال هاتفك ولا إلى الميكروفون.</p>
+
+<h2>الاتصال بالإنترنت</h2>
+<ul>
+  <li><strong>إصدار جديد:</strong> مرة واحدة في اليوم على الأكثر، وفقط عندما يكون الهاتف متصلًا، يُنزّل التطبيق ملفًا عامًا صغيرًا (<code>version.json</code>) مستضافًا على GitHub Pages ليقترح عليك التحديث. لا تُرسَل أي من بياناتك. وكما هو الحال مع أي صفحة ويب، تتلقى الجهة المستضيفة GitHub معلومات اتصال تقنية (عنوان IP، نوع الجهاز) وفق <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">بيان الخصوصية</a> الخاص بها؛ ولا نطّلع نحن عليها.</li>
+  <li><strong>الروابط:</strong> عندما تلمس رابطًا (مواقع رسمية، صفحة التطبيق في المتجر)، يُفتح في متصفحك أو متجر التطبيقات، الذي يطبّق قواعده الخاصة.</li>
 </ul>
 
+<h2>الأداة والإشعارات وشاشة القفل</h2>
+<p>إذا استخدمتها، فقد تعرض أداة الشاشة الرئيسية والمؤقت الجاري (إشعار، شاشة القفل، Dynamic Island) والتذكيرات الاسم الأول للطفل وأوقات آخر الوجبات أو الحفاضات أو النوم. يمكن لأي شخص يرى شاشتك أن يرى هذه المعلومات. يمكنك إزالة الأداة أو إخفاء تفاصيل التذكيرات أو إيقاف هذه الميزات من الإعدادات.</p>
+
+<h2>التصدير والمشاركة</h2>
+<p>يمكنك إنشاء نسخة احتياطية (ملف ZIP) أو ملخص PDF أو نص للمشاركة. تُنشأ هذه الملفات على الهاتف فقط عندما تطلب ذلك، ثم تُرسَل إلى المكان الذي تختاره (بريد إلكتروني، تطبيق مراسلة، تخزين). بعد مشاركتها، تخضع للخدمة التي اخترتها.</p>
+
 <h2>الأطراف الثالثة</h2>
-<p>لا يوجد. لا يحتوي MahD على أي أدوات إعلانات أو تحليلات أو تتبّع.</p>
+<p>لا يوجد. لا يحتوي مهد على أي أدوات إعلانات أو تحليلات أو تتبّع، ولا يبيع أي بيانات ولا يشاركها.</p>
 
 <h2>النسخ الاحتياطي للجهاز</h2>
-<p>إذا فعّلت النسخ الاحتياطي لهاتفك (مثل نسخ Google أو iCloud الاحتياطي)، فقد يُدرج النظام بيانات التطبيق ضمن هذه النسخة. يُدار ذلك من خلال نظام التشغيل وحسابك، وليس من خلال MahD.</p>
+<p>إذا كان النسخ الاحتياطي لهاتفك مفعّلًا، فقد يُدرج النظام بيانات التطبيق. على Android، تحتوي نسخة Google الاحتياطية على بيانات المتابعة والإعدادات؛ أما الصور والمستندات فلا تُدرج فيها، لكنها تُنقل عند الانتقال إلى هاتف جديد. على iPhone، قد تحتوي نسخة iCloud الاحتياطية على جميع البيانات. تُدار هذه النسخ من خلال نظام التشغيل وحسابك، وليس من خلال مهد.</p>
 
 <h2>الاحتفاظ بالبيانات وحذفها</h2>
-<p>تُحفظ البيانات طالما أن التطبيق مثبّت. يمكنك حذفها في أي وقت من داخل التطبيق أو بإلغاء تثبيت MahD، مما يمحو جميع البيانات المحلية.</p>
+<p>تُحفظ البيانات طالما أن التطبيق مثبّت. يمكنك حذفها في أي وقت من داخل التطبيق أو بإلغاء تثبيت مهد، مما يمحو جميع البيانات المحلية.</p>
 
 <h2>الأطفال</h2>
-<p>MahD موجّه إلى الآباء والأمهات البالغين، وليس مصمَّمًا لاستخدام الأطفال.</p>
+<p>مهد موجّه إلى الآباء والأمهات البالغين، وليس مصمَّمًا لاستخدام الأطفال.</p>
 
 <h2>حقوقك</h2>
 <p>بما أننا لا نحتفظ بأي بيانات عنك، فلا شيء لدينا لنقدّمه أو نصحّحه أو نحذفه: تبقى بياناتك تحت سيطرتك الكاملة على جهازك. لأي سؤال، يمكنك مراسلتنا.</p>
 
 <h2>التعديلات</h2>
-<p>إذا أضاف إصدار مستقبلي حسابًا أو مزامنة، فسيتم تحديث هذه الصفحة قبل نشره وتعديل التاريخ أعلاه.</p>
+<p>إذا أضاف إصدار مستقبلي حسابًا أو مزامنة أو أي اتصال آخر، فسيتم تحديث هذه الصفحة قبل نشره وتعديل التاريخ أعلاه.</p>
 
 <h2>التواصل</h2>
 <p>ABIDI Mohamed-Ali – <a href="mailto:mohamedali.abidi.ardox@gmail.com">mohamedali.abidi.ardox@gmail.com</a></p>
@@ -164,34 +226,54 @@
 
 <hr>
 
+<!-- ============================== DEUTSCH ============================== -->
 <section id="de" lang="de">
 <h1>Datenschutzerklärung – MahD</h1>
-<p class="meta">Zuletzt aktualisiert: 19. Oktober 2026</p>
+<p class="meta">Zuletzt aktualisiert: 2. Dezember 2026</p>
 
-<p>MahD ist eine App zur Begleitung der ersten Tage eines Babys (Stillen, Fläschchen, Windeln, Pflege, Gewicht, Fotos, Milchpumpe). Herausgeber ist <strong>ABIDI Mohamed-Ali</strong> („wir“). Diese Seite erklärt, wie die App mit Ihren Daten umgeht.</p>
+<p>MahD ist eine App zur Begleitung von Baby und Mutter: Mahlzeiten, Windeln, Schlaf, Pflege, Gesundheit, Wachstum, Erinnerungen, Termine und Behördengänge. Herausgeber ist <strong>ABIDI Mohamed-Ali</strong> („wir“). Diese Seite erklärt, wie die App mit Ihren Daten umgeht.</p>
 
 <h2>Kurz gesagt</h2>
-<p>MahD funktioniert <strong>vollständig offline</strong>. Es gibt kein Konto, keinen Server und keine Synchronisierung. Alle Angaben, die Sie machen, bleiben auf Ihrem Telefon. Wir erheben, empfangen und teilen keinerlei Daten.</p>
+<p>MahD funktioniert <strong>offline</strong>. Es gibt kein Konto, keinen MahD-Server und keine Synchronisierung. Alles, was Sie eingeben, bleibt auf Ihrem Telefon. Wir erheben, empfangen und teilen keinerlei Daten über Sie oder Ihr Baby. Die einzige Verbindung, die die App herstellt, dient der Prüfung, ob eine neue Version verfügbar ist (siehe „Internetverbindung“).</p>
 
 <h2>Von Ihnen eingegebene Daten</h2>
 <p>Mit der App können Sie ausschließlich auf Ihrem Gerät Folgendes speichern:</p>
 <ul>
-  <li>Angaben zur Begleitung des Babys (Zeiten und Dauer des Stillens, Fläschchen, Windeln, Pflege, Gewicht, Notizen);</li>
-  <li>Angaben zur Milchpumpe;</li>
-  <li>Fotos, die Sie hinzufügen möchten.</li>
+  <li>das Profil des Babys (Vorname, Nachname falls angegeben, Geburtsdatum, Geschlecht);</li>
+  <li>den Alltag: Stillen, Fläschchen, Mahlzeiten und Beikost, Windeln, Schlaf, Aktivitäten, Pflege;</li>
+  <li>Gesundheitsangaben: Behandlungen und Medikamente, Temperaturen, Symptome, Impfungen, Termine und Notizen für die Ärztin oder den Arzt;</li>
+  <li>das Wachstum: Gewicht, Größe, Kopfumfang, Zähne, erste Male;</li>
+  <li>die Begleitung der Mutter: Abpumpen und Milchvorrat;</li>
+  <li>nützliche Kontakte (Kinderarzt, Tagesmutter, Kita…), die Sie selbst hinzufügen;</li>
+  <li>Fotos und Dokumente (eingescannte Unterlagen, PDFs), die Sie hinzufügen möchten.</li>
 </ul>
 <p>Diese Daten werden lokal in der App gespeichert. Sie werden niemals an uns oder an Dritte übermittelt.</p>
 
 <h2>Berechtigungen</h2>
 <ul>
-  <li><strong>Kamera / Fotos:</strong> nur wenn Sie ein Foto hinzufügen, um es aufzunehmen oder aus Ihrer Galerie auszuwählen. Die Fotos bleiben auf dem Gerät.</li>
+  <li><strong>Kamera / Fotos:</strong> nur wenn Sie ein Foto oder Dokument hinzufügen, um es aufzunehmen oder aus Ihrer Galerie auszuwählen. Auf dem iPhone speichert MahD ein Foto nur auf Ihren Wunsch in Ihrer Mediathek.</li>
+  <li><strong>Mitteilungen:</strong> für die Erinnerungen, die Sie festlegen (Pflege, Behandlungen, Termine…), und den laufenden Timer. Sie werden auf dem Telefon erstellt, ohne Server. Sie können ihre Details auf dem Sperrbildschirm in den Einstellungen ausblenden.</li>
+  <li><strong>Internet:</strong> nur für die Prüfung auf eine neue Version und zum Öffnen von Links, die Sie antippen.</li>
+</ul>
+<p>MahD greift weder auf Ihren Standort noch auf die Kontakte Ihres Telefons noch auf das Mikrofon zu.</p>
+
+<h2>Internetverbindung</h2>
+<ul>
+  <li><strong>Neue Version:</strong> höchstens einmal am Tag und nur bei bestehender Verbindung lädt die App eine kleine öffentliche Datei (<code>version.json</code>) von GitHub Pages herunter, um Ihnen ein Update anzubieten. Dabei werden keine Ihrer Daten übermittelt. Wie bei jeder Webseite erhält der Hoster GitHub technische Verbindungsdaten (IP-Adresse, Gerätetyp) gemäß seiner eigenen <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung</a>; wir haben darauf keinen Zugriff.</li>
+  <li><strong>Links:</strong> Wenn Sie einen Link antippen (offizielle Websites, Seite der App im Store), öffnet er sich in Ihrem Browser oder App-Store, die ihre eigenen Regeln anwenden.</li>
 </ul>
 
+<h2>Widget, Mitteilungen und Sperrbildschirm</h2>
+<p>Wenn Sie sie nutzen, können das Widget auf dem Startbildschirm, der laufende Timer (Mitteilung, Sperrbildschirm, Dynamic Island) und Erinnerungen den Vornamen des Babys und die Uhrzeiten der letzten Mahlzeiten, Windeln oder Schlafphasen anzeigen. Jede Person, die Ihren Bildschirm sieht, kann diese Angaben sehen. Sie können das Widget entfernen, die Details der Erinnerungen ausblenden oder diese Funktionen in den Einstellungen deaktivieren.</p>
+
+<h2>Export und Teilen</h2>
+<p>Sie können eine Sicherung (ZIP-Datei), eine PDF-Zusammenfassung oder einen Text zum Teilen erstellen. Diese Dateien werden nur auf Ihren Wunsch auf dem Telefon erstellt und dann dorthin gesendet, wohin Sie möchten (E-Mail, Messenger, Speicher). Nach dem Teilen unterliegen sie dem von Ihnen gewählten Dienst.</p>
+
 <h2>Dritte</h2>
-<p>Keine. MahD enthält keine Werbe-, Analyse- oder Tracking-Tools.</p>
+<p>Keine. MahD enthält keine Werbe-, Analyse- oder Tracking-Tools und verkauft oder teilt keine Daten.</p>
 
 <h2>Gerätesicherung</h2>
-<p>Wenn Sie die Sicherung Ihres Telefons aktiviert haben (z. B. Google- oder iCloud-Backup), kann das Betriebssystem die Daten der App in diese Sicherung aufnehmen. Diese wird von Ihrem Betriebssystem und Ihrem Konto verwaltet, nicht von MahD.</p>
+<p>Wenn die Sicherung Ihres Telefons aktiviert ist, kann das Betriebssystem die Daten der App einbeziehen. Unter Android enthält das Google-Backup die Begleitdaten und Einstellungen; Fotos und Dokumente sind nicht enthalten, werden aber beim Umzug auf ein neues Telefon übertragen. Auf dem iPhone kann das iCloud-Backup alle Daten enthalten. Diese Sicherungen werden von Ihrem Betriebssystem und Ihrem Konto verwaltet, nicht von MahD.</p>
 
 <h2>Speicherdauer und Löschung</h2>
 <p>Die Daten bleiben gespeichert, solange die App installiert ist. Sie können sie jederzeit in der App löschen oder MahD deinstallieren, wodurch alle lokalen Daten gelöscht werden.</p>
@@ -203,7 +285,7 @@
 <p>Da wir keine Daten über Sie speichern, gibt es nichts, das wir herausgeben, berichtigen oder löschen könnten: Sie behalten die volle Kontrolle über Ihre Daten auf Ihrem Gerät. Bei Fragen können Sie uns gerne schreiben.</p>
 
 <h2>Änderungen</h2>
-<p>Falls eine künftige Version ein Konto oder eine Synchronisierung einführt, wird diese Seite vor der Veröffentlichung aktualisiert und das obige Datum geändert.</p>
+<p>Falls eine künftige Version ein Konto, eine Synchronisierung oder eine andere Verbindung einführt, wird diese Seite vor der Veröffentlichung aktualisiert und das obige Datum geändert.</p>
 
 <h2>Kontakt</h2>
 <p>ABIDI Mohamed-Ali – <a href="mailto:mohamedali.abidi.ardox@gmail.com">mohamedali.abidi.ardox@gmail.com</a></p>
@@ -211,34 +293,54 @@
 
 <hr>
 
+<!-- ============================== ITALIANO ============================== -->
 <section id="it" lang="it">
 <h1>Informativa sulla privacy – MahD</h1>
-<p class="meta">Ultimo aggiornamento: 19 ottobre 2026</p>
+<p class="meta">Ultimo aggiornamento: 2 dicembre 2026</p>
 
-<p>MahD è un'app per seguire i primi giorni del neonato (poppate, biberon, pannolini, cure, peso, foto, tiralatte). È pubblicata da <strong>ABIDI Mohamed-Ali</strong> («noi»). Questa pagina spiega come l'app tratta i tuoi dati.</p>
+<p>MahD è un'app per seguire il neonato e la sua mamma: pasti, pannolini, sonno, cure, salute, crescita, ricordi, appuntamenti e pratiche. È pubblicata da <strong>ABIDI Mohamed-Ali</strong> («noi»). Questa pagina spiega come l'app tratta i tuoi dati.</p>
 
 <h2>In breve</h2>
-<p>MahD funziona <strong>completamente offline</strong>. Non c'è nessun account, nessun server e nessuna sincronizzazione. Tutte le informazioni che inserisci restano sul tuo telefono. Non raccogliamo, non riceviamo e non condividiamo alcun dato.</p>
+<p>MahD funziona <strong>offline</strong>. Non c'è nessun account, nessun server MahD e nessuna sincronizzazione. Tutto ciò che inserisci resta sul tuo telefono. Non raccogliamo, non riceviamo e non condividiamo alcun dato su di te o sul tuo bambino. L'unica connessione effettuata dall'app serve a sapere se esiste una nuova versione (vedi «Connessione a Internet»).</p>
 
 <h2>Dati che inserisci</h2>
 <p>L'app ti permette di registrare, solo sul tuo dispositivo:</p>
 <ul>
-  <li>le informazioni sul neonato (orari e durata delle poppate, biberon, pannolini, cure, peso, note);</li>
-  <li>le informazioni sul tiralatte;</li>
-  <li>le foto che scegli di aggiungere.</li>
+  <li>il profilo del bambino (nome, cognome se lo inserisci, data di nascita, sesso);</li>
+  <li>il quotidiano: poppate, biberon, pasti e svezzamento, pannolini, sonno, attività, cure;</li>
+  <li>informazioni sulla salute: terapie e farmaci, temperature, sintomi, vaccini, appuntamenti e note per il professionista sanitario;</li>
+  <li>la crescita: peso, altezza, circonferenza cranica, denti, prime volte;</li>
+  <li>il percorso della mamma: tiralatte e scorta di latte;</li>
+  <li>i contatti utili (pediatra, tata, nido…) che aggiungi tu;</li>
+  <li>le foto e i documenti (carte scansionate, PDF) che scegli di aggiungere.</li>
 </ul>
 <p>Questi dati sono memorizzati localmente nell'app. Non vengono mai inviati a noi né a terzi.</p>
 
 <h2>Autorizzazioni</h2>
 <ul>
-  <li><strong>Fotocamera / foto:</strong> solo quando aggiungi una foto, per scattarla o sceglierla dalla galleria. Le foto restano sul dispositivo.</li>
+  <li><strong>Fotocamera / foto:</strong> solo quando aggiungi una foto o un documento, per scattarlo o sceglierlo dalla galleria. Su iPhone, MahD salva una foto nella tua libreria solo se lo chiedi.</li>
+  <li><strong>Notifiche:</strong> per i promemoria che imposti (cure, terapie, appuntamenti…) e per il timer in corso. Sono create sul telefono, senza server. Puoi nascondere i dettagli sulla schermata di blocco nelle Impostazioni.</li>
+  <li><strong>Internet:</strong> solo per verificare una nuova versione e per aprire i link che tocchi.</li>
+</ul>
+<p>MahD non accede alla tua posizione, ai contatti del telefono né al microfono.</p>
+
+<h2>Connessione a Internet</h2>
+<ul>
+  <li><strong>Nuova versione:</strong> al massimo una volta al giorno, e solo se il telefono è connesso, l'app scarica un piccolo file pubblico (<code>version.json</code>) ospitato su GitHub Pages per proporti un aggiornamento. Nessuno dei tuoi dati viene inviato. Come per qualsiasi pagina web, l'hosting GitHub riceve informazioni tecniche di connessione (indirizzo IP, tipo di dispositivo) secondo la propria <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">informativa sulla privacy</a>; noi non vi abbiamo accesso.</li>
+  <li><strong>Link:</strong> quando tocchi un link (siti ufficiali, pagina dell'app nello store), si apre nel tuo browser o nello store, che applica le proprie regole.</li>
 </ul>
 
+<h2>Widget, notifiche e schermata di blocco</h2>
+<p>Se li usi, il widget della schermata Home, il timer in corso (notifica, schermata di blocco, Dynamic Island) e i promemoria possono mostrare il nome del bambino e gli orari degli ultimi pasti, pannolini o sonni. Chiunque veda il tuo schermo può vedere queste informazioni. Puoi rimuovere il widget, nascondere i dettagli dei promemoria o disattivare queste funzioni nelle Impostazioni.</p>
+
+<h2>Esportazione e condivisione</h2>
+<p>Puoi creare un backup (file ZIP), un riepilogo PDF o un testo da condividere. Questi file vengono creati sul telefono solo quando lo chiedi, poi inviati dove scegli (e-mail, messaggistica, archiviazione). Una volta condivisi, sono soggetti al servizio che hai scelto.</p>
+
 <h2>Terze parti</h2>
-<p>Nessuna. MahD non contiene strumenti pubblicitari, di analisi o di tracciamento.</p>
+<p>Nessuna. MahD non contiene strumenti pubblicitari, di analisi o di tracciamento, e non vende né condivide alcun dato.</p>
 
 <h2>Backup del dispositivo</h2>
-<p>Se hai attivato il backup del telefono (ad esempio il backup di Google o iCloud), il sistema può includere i dati dell'app in tale backup. È gestito dal sistema operativo e dal tuo account, non da MahD.</p>
+<p>Se il backup del telefono è attivo, il sistema può includervi i dati dell'app. Su Android, il backup di Google contiene i dati di monitoraggio e le impostazioni; foto e documenti non sono inclusi, ma vengono trasferiti quando passi a un nuovo telefono. Su iPhone, il backup di iCloud può contenere tutti i dati. Questi backup sono gestiti dal sistema operativo e dal tuo account, non da MahD.</p>
 
 <h2>Conservazione ed eliminazione</h2>
 <p>I dati vengono conservati finché l'app è installata. Puoi eliminarli in qualsiasi momento dall'app o disinstallando MahD, operazione che cancella tutti i dati locali.</p>
@@ -250,9 +352,143 @@
 <p>Poiché non deteniamo alcun dato che ti riguarda, non abbiamo nulla da fornirti, rettificare o cancellare: mantieni il pieno controllo dei tuoi dati sul tuo dispositivo. Per qualsiasi domanda, puoi scriverci.</p>
 
 <h2>Modifiche</h2>
-<p>Se una versione futura introdurrà un account o una sincronizzazione, questa pagina sarà aggiornata prima della pubblicazione e la data qui sopra modificata.</p>
+<p>Se una versione futura introdurrà un account, una sincronizzazione o un'altra connessione, questa pagina sarà aggiornata prima della pubblicazione e la data qui sopra modificata.</p>
 
 <h2>Contatti</h2>
+<p>ABIDI Mohamed-Ali – <a href="mailto:mohamedali.abidi.ardox@gmail.com">mohamedali.abidi.ardox@gmail.com</a></p>
+</section>
+
+<hr>
+
+<!-- ============================== ESPAÑOL ============================== -->
+<section id="es" lang="es">
+<h1>Política de privacidad – MahD</h1>
+<p class="meta">Última actualización: 2 de diciembre de 2026</p>
+
+<p>MahD es una aplicación para el seguimiento del bebé y de su madre: tomas, pañales, sueño, cuidados, salud, crecimiento, recuerdos, citas y trámites. La publica <strong>ABIDI Mohamed-Ali</strong> («nosotros»). Esta página explica cómo trata la aplicación tus datos.</p>
+
+<h2>En resumen</h2>
+<p>MahD funciona <strong>sin conexión</strong>. No hay cuenta, ni servidor de MahD, ni sincronización. Todo lo que introduces se queda en tu teléfono. No recopilamos, no recibimos ni compartimos ningún dato sobre ti o tu bebé. La única conexión que hace la aplicación sirve para saber si hay una nueva versión (ver «Conexión a Internet»).</p>
+
+<h2>Datos que introduces</h2>
+<p>La aplicación te permite registrar, solo en tu dispositivo:</p>
+<ul>
+  <li>el perfil del bebé (nombre, apellido si lo indicas, fecha de nacimiento, sexo);</li>
+  <li>el día a día: lactancia, biberones, comidas y alimentación complementaria, pañales, sueño, actividades, cuidados;</li>
+  <li>información de salud: tratamientos y medicamentos, temperaturas, síntomas, vacunas, citas y notas para el profesional sanitario;</li>
+  <li>el crecimiento: peso, talla, perímetro craneal, dientes, primeras veces;</li>
+  <li>el seguimiento de la madre: extracción de leche y reserva de leche;</li>
+  <li>los contactos útiles (pediatra, niñera, guardería…) que añades tú;</li>
+  <li>las fotos y documentos (papeles escaneados, PDF) que decides añadir.</li>
+</ul>
+<p>Estos datos se guardan localmente en la aplicación. Nunca se envían a nosotros ni a terceros.</p>
+
+<h2>Permisos</h2>
+<ul>
+  <li><strong>Cámara / fotos:</strong> solo cuando añades una foto o un documento, para hacerlo o elegirlo de tu galería. En iPhone, MahD guarda una foto en tu fototeca solo si se lo pides.</li>
+  <li><strong>Notificaciones:</strong> para los recordatorios que programas (cuidados, tratamientos, citas…) y el cronómetro en curso. Se crean en el teléfono, sin servidor. Puedes ocultar su detalle en la pantalla de bloqueo en Ajustes.</li>
+  <li><strong>Internet:</strong> solo para comprobar si hay una nueva versión y para abrir los enlaces que tocas.</li>
+</ul>
+<p>MahD no accede a tu ubicación, a los contactos del teléfono ni al micrófono.</p>
+
+<h2>Conexión a Internet</h2>
+<ul>
+  <li><strong>Nueva versión:</strong> como máximo una vez al día, y solo si el teléfono está conectado, la aplicación descarga un pequeño archivo público (<code>version.json</code>) alojado en GitHub Pages para proponerte una actualización. No se envía ninguno de tus datos. Como con cualquier página web, el alojamiento GitHub recibe información técnica de conexión (dirección IP, tipo de dispositivo) según su propia <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>; nosotros no tenemos acceso a ella.</li>
+  <li><strong>Enlaces:</strong> cuando tocas un enlace (sitios oficiales, ficha de la aplicación en la tienda), se abre en tu navegador o tu tienda de aplicaciones, que aplica sus propias normas.</li>
+</ul>
+
+<h2>Widget, notificaciones y pantalla de bloqueo</h2>
+<p>Si los usas, el widget de la pantalla de inicio, el cronómetro en curso (notificación, pantalla de bloqueo, Dynamic Island) y los recordatorios pueden mostrar el nombre del bebé y las horas de las últimas tomas, pañales o siestas. Cualquier persona que vea tu pantalla puede ver esta información. Puedes quitar el widget, ocultar el detalle de los recordatorios o desactivar estas funciones en Ajustes.</p>
+
+<h2>Exportación y compartir</h2>
+<p>Puedes crear una copia de seguridad (archivo ZIP), un resumen en PDF o un texto para compartir. Estos archivos se crean en el teléfono solo cuando lo pides y luego se envían a donde elijas (correo, mensajería, almacenamiento). Una vez compartidos, dependen del servicio que hayas elegido.</p>
+
+<h2>Terceros</h2>
+<p>Ninguno. MahD no incluye herramientas de publicidad, analítica ni seguimiento, y no vende ni comparte ningún dato.</p>
+
+<h2>Copia de seguridad del dispositivo</h2>
+<p>Si la copia de seguridad del teléfono está activada, el sistema puede incluir los datos de la aplicación. En Android, la copia de Google contiene los datos de seguimiento y los ajustes; las fotos y documentos no se incluyen, pero se transfieren al cambiar de teléfono. En iPhone, la copia de iCloud puede contener todos los datos. Estas copias las gestionan tu sistema y tu cuenta, no MahD.</p>
+
+<h2>Conservación y eliminación</h2>
+<p>Los datos se conservan mientras la aplicación esté instalada. Puedes eliminarlos en cualquier momento desde la aplicación o desinstalando MahD, lo que borra todos los datos locales.</p>
+
+<h2>Menores</h2>
+<p>MahD está dirigida a padres y madres adultos. No está diseñada para que la usen niños.</p>
+
+<h2>Tus derechos</h2>
+<p>Como no conservamos ningún dato sobre ti, no tenemos nada que facilitarte, rectificar ni borrar: mantienes el control total de tus datos en tu dispositivo. Para cualquier pregunta, puedes escribirnos.</p>
+
+<h2>Cambios</h2>
+<p>Si una versión futura añade una cuenta, una sincronización u otra conexión, esta página se actualizará antes de su publicación y se cambiará la fecha indicada arriba.</p>
+
+<h2>Contacto</h2>
+<p>ABIDI Mohamed-Ali – <a href="mailto:mohamedali.abidi.ardox@gmail.com">mohamedali.abidi.ardox@gmail.com</a></p>
+</section>
+
+<hr>
+
+<!-- ============================== PORTUGUÊS (BRASIL) ============================== -->
+<section id="pt" lang="pt-BR">
+<h1>Política de privacidade – MahD</h1>
+<p class="meta">Última atualização: 2 de dezembro de 2026</p>
+
+<p>MahD é um aplicativo para acompanhar o bebê e a mãe: mamadas, fraldas, sono, cuidados, saúde, crescimento, lembranças, consultas e documentos. É publicado por <strong>ABIDI Mohamed-Ali</strong> («nós»). Esta página explica como o aplicativo trata os seus dados.</p>
+
+<h2>Resumo</h2>
+<p>O MahD funciona <strong>offline</strong>. Não há conta, nem servidor do MahD, nem sincronização. Tudo o que você registra fica no seu celular. Não coletamos, não recebemos e não compartilhamos nenhum dado sobre você ou seu bebê. A única conexão feita pelo aplicativo serve para saber se existe uma nova versão (veja «Conexão com a Internet»).</p>
+
+<h2>Dados que você registra</h2>
+<p>O aplicativo permite registrar, somente no seu aparelho:</p>
+<ul>
+  <li>o perfil do bebê (nome, sobrenome se você informar, data de nascimento, sexo);</li>
+  <li>o dia a dia: amamentação, mamadeiras, refeições e introdução alimentar, fraldas, sono, atividades, cuidados;</li>
+  <li>informações de saúde: tratamentos e medicamentos, temperaturas, sintomas, vacinas, consultas e notas para o profissional de saúde;</li>
+  <li>o crescimento: peso, altura, perímetro cefálico, dentes, primeiras vezes;</li>
+  <li>o acompanhamento da mãe: extração de leite e estoque de leite;</li>
+  <li>contatos úteis (pediatra, babá, creche…) que você mesmo adiciona;</li>
+  <li>as fotos e documentos (papéis digitalizados, PDF) que você escolhe adicionar.</li>
+</ul>
+<p>Esses dados ficam armazenados localmente no aplicativo. Nunca são enviados para nós nem para terceiros.</p>
+
+<h2>Permissões</h2>
+<ul>
+  <li><strong>Câmera / fotos:</strong> somente quando você adiciona uma foto ou um documento, para tirá-lo ou escolhê-lo na galeria. No iPhone, o MahD salva uma foto na sua fototeca somente se você pedir.</li>
+  <li><strong>Notificações:</strong> para os lembretes que você programa (cuidados, tratamentos, consultas…) e o cronômetro em andamento. São criadas no celular, sem servidor. Você pode ocultar os detalhes na tela de bloqueio em Ajustes.</li>
+  <li><strong>Internet:</strong> somente para verificar se há uma nova versão e para abrir os links que você toca.</li>
+</ul>
+<p>O MahD não acessa sua localização, os contatos do celular nem o microfone.</p>
+
+<h2>Conexão com a Internet</h2>
+<ul>
+  <li><strong>Nova versão:</strong> no máximo uma vez por dia, e somente se o celular estiver conectado, o aplicativo baixa um pequeno arquivo público (<code>version.json</code>) hospedado no GitHub Pages para sugerir uma atualização. Nenhum dado seu é enviado. Como em qualquer página da web, a hospedagem GitHub recebe informações técnicas de conexão (endereço IP, tipo de aparelho) conforme a sua própria <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade</a>; nós não temos acesso a elas.</li>
+  <li><strong>Links:</strong> quando você toca em um link (sites oficiais, página do aplicativo na loja), ele abre no seu navegador ou na loja de aplicativos, que aplica as próprias regras.</li>
+</ul>
+
+<h2>Widget, notificações e tela de bloqueio</h2>
+<p>Se você os usar, o widget da tela inicial, o cronômetro em andamento (notificação, tela de bloqueio, Dynamic Island) e os lembretes podem mostrar o nome do bebê e os horários das últimas mamadas, fraldas ou sonecas. Qualquer pessoa que veja a sua tela pode ver essas informações. Você pode remover o widget, ocultar os detalhes dos lembretes ou desativar essas funções em Ajustes.</p>
+
+<h2>Exportação e compartilhamento</h2>
+<p>Você pode criar um backup (arquivo ZIP), um resumo em PDF ou um texto para compartilhar. Esses arquivos são criados no celular somente quando você pede e depois enviados para onde você escolher (e-mail, mensagens, armazenamento). Depois de compartilhados, ficam sujeitos ao serviço que você escolheu.</p>
+
+<h2>Terceiros</h2>
+<p>Nenhum. O MahD não contém ferramentas de publicidade, análise ou rastreamento, e não vende nem compartilha nenhum dado.</p>
+
+<h2>Backup do aparelho</h2>
+<p>Se o backup do celular estiver ativado, o sistema pode incluir os dados do aplicativo. No Android, o backup do Google contém os dados de acompanhamento e as configurações; fotos e documentos não são incluídos, mas são transferidos quando você troca de celular. No iPhone, o backup do iCloud pode conter todos os dados. Esses backups são gerenciados pelo seu sistema e pela sua conta, não pelo MahD.</p>
+
+<h2>Retenção e exclusão</h2>
+<p>Os dados são mantidos enquanto o aplicativo estiver instalado. Você pode excluí-los a qualquer momento pelo aplicativo ou desinstalando o MahD, o que apaga todos os dados locais.</p>
+
+<h2>Crianças</h2>
+<p>O MahD é destinado a pais e mães adultos. Não foi feito para ser usado por crianças.</p>
+
+<h2>Seus direitos</h2>
+<p>Como não guardamos nenhum dado sobre você, não temos nada a fornecer, corrigir ou apagar: você mantém o controle total dos seus dados no seu aparelho. Para qualquer dúvida, escreva para nós.</p>
+
+<h2>Alterações</h2>
+<p>Se uma versão futura adicionar uma conta, sincronização ou outra conexão, esta página será atualizada antes da publicação e a data acima alterada.</p>
+
+<h2>Contato</h2>
 <p>ABIDI Mohamed-Ali – <a href="mailto:mohamedali.abidi.ardox@gmail.com">mohamedali.abidi.ardox@gmail.com</a></p>
 </section>
 </main>
