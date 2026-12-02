@@ -1,5 +1,4 @@
 {
   "android": { "latest": "1.8.1", "minSupported": "1.0.0" },
-  "ios":     { "latest": "1.8.1", "minSupported": "1.0.0" },
-  "notes": { "1.8.1": { "fr": "• Test de la mise à jour", "en": "• Update test" } }
+  "ios":     { "latest": "1.8.1", "minSupported": "1.0.0" }
 }
